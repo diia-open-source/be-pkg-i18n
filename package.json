@@ -1,6 +1,6 @@
 {
     "name": "@diia-inhouse/i18n",
-    "version": "3.9.5",
+    "version": "3.9.6",
     "description": "Internationalization package",
     "license": "SEE LICENSE IN LICENSE.md",
     "author": "diia-team",
@@ -32,7 +32,7 @@
     "dependencies": {
         "@diia-inhouse/diia-logger": "4.7.71",
         "@diia-inhouse/diia-metrics": "7.1.200",
-        "glob": "14.0.6",
+        "glob": "15.0.5",
         "i18next": "26.3.4",
         "i18next-fs-backend": "2.6.6"
     },
@@ -41,7 +41,7 @@
         "@diia-inhouse/configs": "7.6.0",
         "@diia-inhouse/errors": "2.3.53",
         "@diia-inhouse/oxc-config": "6.2.2",
-        "@diia-inhouse/test": "8.4.21",
+        "@diia-inhouse/test": "8.4.22",
         "@diia-inhouse/types": "14.16.0",
         "@diia-inhouse/validators": "4.0.1",
         "@types/node": "25.6.2",
